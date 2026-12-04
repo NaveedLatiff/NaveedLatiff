@@ -19,9 +19,9 @@ Karachi, Pakistan
 
 ## About
 
-<h3>I build web applications with the <b>MERN stack</b> and <b>Next.js</b>, and I ship them with <b>Docker, Kubernetes and AWS</b>.</h3>
+<h3>I'm a Full Stack Developer who loves learning. I build with the <b>MERN stack</b> and <b>Next.js</b>, and I'm growing into <b>DevOps</b> one tool at a time.</h3>
 
-<h4>I like owning a product from end to end: responsive React interfaces, Node.js and REST API backends, database design, and the CI/CD pipelines that get it all into production.</h4>
+<h4>Right now I'm going deeper into Docker, Kubernetes, Terraform, Jenkins and GitOps with ArgoCD on AWS. I build small projects to put each thing I learn into practice, and I enjoy sharing what I figure out along the way.</h4>
 
 <h4>🌐 <b>Portfolio:</b> <a href="https://naveedlatif.com">naveedlatif.com</a></h4>
 
