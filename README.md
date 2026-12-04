@@ -19,10 +19,11 @@ Karachi, Pakistan
 
 ## About
 
-I build web applications with the **MERN stack** and **Next.js**, and I ship them with **Docker, Kubernetes and AWS**.
-I like owning a product from end to end: responsive React interfaces, Node.js and REST API backends, database design, and the CI/CD pipelines that get it all into production.
+<h3>I build web applications with the <b>MERN stack</b> and <b>Next.js</b>, and I ship them with <b>Docker, Kubernetes and AWS</b>.</h3>
 
-**Portfolio:** [naveedlatif.com](https://naveedlatif.com) &nbsp;·&nbsp; [About](https://naveedlatif.com/about/)
+<h4>I like owning a product from end to end: responsive React interfaces, Node.js and REST API backends, database design, and the CI/CD pipelines that get it all into production.</h4>
+
+<h4>🌐 <b>Portfolio:</b> <a href="https://naveedlatif.com">naveedlatif.com</a></h4>
 
 <br>
 
@@ -95,20 +96,6 @@ I like owning a product from end to end: responsive React interfaces, Node.js an
     </td>
   </tr>
 </table>
-
-<br>
-
-## Selected work
-
-Each project has a full case study on my portfolio.
-
-| Project | What it is |
-|---|---|
-| [**Alumni Link**](https://naveedlatif.com/projects/alumni-link/) | The Saylani IT alumni network: community feed, weekly Launchpad, search and jobs |
-| [**SaylBot**](https://naveedlatif.com/projects/saylbot/) | AI chatbot builder for businesses |
-| [**Shaman Textile**](https://naveedlatif.com/projects/shaman-textile/) | Knitted fabric and garment manufacturer's website with a quote flow and chat assistant |
-| [**Darul Uloom Memon**](https://naveedlatif.com/projects/darul-uloom-memon/) | Multilingual full stack platform for an Islamic institution |
-| [**SnapFreez**](https://naveedlatif.com/projects/snapfreez/) | AI powered event engagement platform for photography studios |
 
 <br>
 
